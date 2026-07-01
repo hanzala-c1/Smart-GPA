@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginBottom="8dp">
+
+    <EditText
+        android:id="@+id/gradeNameInput"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_weight="1"
+        android:hint="A+"
+        android:textSize="12sp"
+        android:inputType="text"
+        android:layout_marginEnd="4dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"/>
+
+    <EditText
+        android:id="@+id/gradeMinInput"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_weight="1"
+        android:hint="85"
+        android:textSize="12sp"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="4dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"/>
+
+    <EditText
+        android:id="@+id/gradeMaxInput"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_weight="1"
+        android:hint="100"
+        android:textSize="12sp"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="4dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"/>
+
+    <EditText
+        android:id="@+id/gradePointInput"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_weight="1"
+        android:hint="4.0"
+        android:textSize="12sp"
+        android:inputType="numberDecimal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"/>
+
+</LinearLayout>
+
